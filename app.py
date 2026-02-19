@@ -7,9 +7,9 @@ from fastapi.responses import HTMLResponse
 from pydantic import BaseModel
 import google.generativeai as genai
 from datetime import datetime
+import os
 
-
-GEMINI_API_KEY = "AIzaSyD7tJQ9xqtZ6ORNOhBwuRKcU5Dq6N7YuD8" 
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 DB_NAME = "college_sis.db"
 
 genai.configure(api_key=GEMINI_API_KEY)
