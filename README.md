@@ -54,7 +54,7 @@ The system reads handwritten attendance sheets containing roll numbers, dates, a
 ## ▶ How to Run
 
 1. Clone the repository:
-   git clone https://github.com/gaargin05/genaiproject1.git
+   git clone https://github.com/gaargin05/paper-to-digital-attendance-system.git
 
 2. Install dependencies:
    pip install -r requirements.txt
